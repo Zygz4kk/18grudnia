@@ -17,7 +17,9 @@
     <ListView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:entries="@array/potrawy"/>
+        android:entries="@array/potrawy">
+
+    </ListView>
 
     <TextView
         android:id="@+id/textView2"
@@ -25,14 +27,24 @@
         android:layout_height="wrap_content"
         android:text="TextView" />
 
-    <TextView
-        android:id="@+id/textView3"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Prezenty: " />
-
     <ListView
         android:id="@+id/listaViewPrezenty"
         android:layout_width="match_parent"
-        android:layout_height="match_parent" />
+        android:layout_height="wrap_content"
+        android:layout_weight="1"/>
+
+    <EditText
+        android:id="@+id/editTextPrezent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Name"
+        android:hint="Jaki prezent?"/>
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dodaj Prezent!" />
 </LinearLayout>
