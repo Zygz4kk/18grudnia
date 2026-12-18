@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">18grudnia</string>
+    <string-array name="potrawy">
+        <item>barszcz</item>
+        <item>uszka</item>
+        <item>makowiec</item>
+        <item>kutia</item>
+        <item>piernik</item>
+        <item>karp</item>
+    </string-array>
+</resources>
